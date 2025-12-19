@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-jaggery: #8b4a2b;
+  --color-turmeric: #f2b705;
+  --color-banana: #2f6f4e;
+  --color-clay: #d96c2c;
+  --color-rice: #faf7f2;
+
+  /* Fonts */
+  --font-heading: "Merriweather", serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+button, a {
+  @apply touch-manipulation;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+  @apply bg-[color:var(--color-rice)] text-gray-800 font-[var(--font-body)];
+}
+
+h1, h2, h3 {
+  @apply font-[var(--font-heading)] text-[color:var(--color-jaggery)];
+}
+
