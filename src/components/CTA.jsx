@@ -1,5 +1,6 @@
 /* eslint-disable no-unused-vars */
 import { motion } from "framer-motion";
+import ctaBG from '../assets/Ellu_Urundai.png'
 
 export default function CTA() {
   return (
@@ -9,7 +10,7 @@ export default function CTA() {
         className="absolute inset-0 bg-cover bg-center"
         style={{
           backgroundImage:
-            "url('../src/assets/Ellu_Urundai.png')",
+            `url(${ctaBG})`,
         }}
       />
 
