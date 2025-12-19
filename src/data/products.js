@@ -1,3 +1,7 @@
+import ElluUrundai from "../assets/Ellu_Urundai.png";
+import Chikki from "../assets/chikki.png";
+import Adhirasam from "../assets/Adhirasam.png";
+
 const products = [
   {
     id: 1,
@@ -12,24 +16,21 @@ const products = [
     name: "Ellu Urundai",
     description: "Sesame seeds & jaggery laddoos made in small batches.",
     price: "₹220 / pack",
-    image:
-      "../src/assets/Ellu_Urundai.png",
+    image: ElluUrundai,
   },
   {
     id: 3,
     name: "Peanut Chikki",
     description: "Crunchy groundnuts bound with natural jaggery.",
     price: "₹180 / pack",
-    image:
-      "../src/assets/chikki.png",
+    image: Chikki,
   },
   {
     id: 4,
     name: "Adhirasam",
     description: "Deep-fried festive sweet with rice flour & jaggery.",
     price: "₹300 / 500g",
-    image:
-      "../src/assets/Adhirasam.png",
+    image: Adhirasam,
   },
 ];
 
